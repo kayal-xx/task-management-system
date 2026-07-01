@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskManagementApi", "TaskManagementApi\TaskManagementApi.csproj", "{C184657C-FA62-421B-99D7-43A1F1341110}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C184657C-FA62-421B-99D7-43A1F1341110}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C184657C-FA62-421B-99D7-43A1F1341110}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C184657C-FA62-421B-99D7-43A1F1341110}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C184657C-FA62-421B-99D7-43A1F1341110}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {75AD5818-CB2B-4269-89D4-9712FCE05119}
+	EndGlobalSection
+EndGlobal
